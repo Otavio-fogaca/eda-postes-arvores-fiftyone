@@ -1,0 +1,23 @@
+[project]
+name = "eda-postes-arvores-fiftyone"
+version = "0.1.0"
+description = "Exploracao e auditoria de imagens de postes e arvores com FiftyOne"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fiftyone",
+    "python-dotenv",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "opencv-python",
+    "pillow",
+    "tqdm",
+]
+
+[dependency-groups]
+dev = [
+    "notebook",
+    "ipykernel",
+]
