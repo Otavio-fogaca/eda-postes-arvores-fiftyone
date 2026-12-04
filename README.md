@@ -125,27 +125,6 @@ O terminal exibirá o endereço local do FiftyOne App. Para encerrar, pressione 
 
 Tags do FiftyOne podem ser usadas para triagem exploratória (ex.: `possible_contact`, `motion_blur`, `ambiguous`). Elas não substituem labels estruturados de treinamento, como bounding boxes ou máscaras.
 
-## Estrutura do projeto
-
-```text
-eda-postes-arvores-fiftyone/
-├── config/
-│   └── settings.py
-├── scripts/
-│   ├── carregar_dataset.py
-│   ├── calcular_metadados.py
-│   └── visualizar_dataset.py
-├── notebooks/
-├── reports/
-│   ├── figures/
-│   └── analysis/
-├── .env.example
-├── .gitignore
-├── .python-version
-├── pyproject.toml
-└── README.md
-```
-
 ## Observações
 
 - Não versionar `.venv/`, `.env`, imagens ou banco de dados local do FiftyOne.
